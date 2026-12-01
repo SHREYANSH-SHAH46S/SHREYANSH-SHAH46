@@ -47,7 +47,7 @@ Welcome to my GitHub profile! I'm an IT student passionate about programming, so
 
 ## 🤝 Connect With Me
 
-- 🐙 GitHub: [@SHREYANSH_SHAH46S](https://github.com/SHREYANSH_SHAH46S)
+- 🐙 GitHub: [@SHREYANSH_SHAH46S]([https://github.com/SHREYANSH_SHAH46S](https://github.com/SHREYANSH-SHAH46S))
 
 ---
 
