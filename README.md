@@ -1,3 +1,5 @@
+&#x20;\<p align="center">   \<img src="./dev.jpg" width="100%" alt="Shreyansh GitHub Banner"> \</p>
+
 # 👋 Hi, I'm Shreyansh Shah
 
 ### 💻 B.Tech Information Technology Student | Aspiring Full Stack Developer | Tech Enthusiast
@@ -15,33 +17,38 @@ Welcome to my GitHub profile! I'm an IT student passionate about programming, so
 ## 🛠️ Tech Stack & Tools
 
 **Languages**
+
 - C, C++, Python, JavaScript
 
 **Frontend**
+
 - HTML5, CSS3, React.js
 
 **Backend & Database**
+
 - Node.js, MongoDB
 
 **Tools**
+
 - Git, GitHub, VS Code
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technology |
-|---|---|---|
-| College Management System | Student and faculty management | React, Vite |
-| More projects coming soon! | Stay tuned | 🚀 |
+| Project                    | Description                    | Technology  |
+| -------------------------- | ------------------------------ | ----------- |
+| College Management System  | Student and faculty management | React, Vite |
+| More projects coming soon! | Stay tuned                     | 🚀          |
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SHREYANSH-SHAH46S&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SHREYANSH-SHAH46S&layout=compact&theme=tokyonight)
+
+
+
 ---
 
 ## 🤝 Connect With Me
