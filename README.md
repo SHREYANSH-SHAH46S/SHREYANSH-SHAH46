@@ -1,4 +1,4 @@
-&#x20;\<p align="center">   \<img src="./dev.jpg" width="100%" alt="Shreyansh GitHub Banner"> \</p>
+<img src="./dev.jpg" width="100%" alt="Shreyansh GitHub Banner">
 
 # 👋 Hi, I'm Shreyansh Shah
 
