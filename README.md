@@ -39,15 +39,14 @@ Welcome to my GitHub profile! I'm an IT student passionate about programming, so
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SHREYANSH_SHAH46S&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SHREYANSH-SHAH46S&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SHREYANSH_SHAH46S&layout=compact&theme=tokyonight)
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SHREYANSH-SHAH46S&layout=compact&theme=tokyonight)
 ---
 
 ## 🤝 Connect With Me
 
-- 🐙 GitHub: [@SHREYANSH_SHAH46S]([https://github.com/SHREYANSH_SHAH46S](https://github.com/SHREYANSH-SHAH46S))
+- 🐙 GitHub: [@SHREYANSH-SHAH46S](https://github.com/SHREYANSH-SHAH46S)
 
 ---
 
